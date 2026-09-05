@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <link rel="stylesheet" href="styles.css">
+        <title>MrHan | Portfolio</title>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+            rel="stylesheet">
+
+    </head>
+    <body>
+
+        <header>
+            <div class="container">
+                <nav>
+                    <a href="#" class="logo">MrHan</a>
+                    <ul class="nav-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    <div class="nav-right">
+                        <div class="menu-toggle" id="menu-toggle">
+                            <i class="fas fa-bars"></i>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <div class="toast" id="download-toast">📄 Downloading CV ...</div>
+
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text scroll-reveal">
+                        <h1>Hi, I'm Han Lwin Shein</h1>
+                        <p>I'm a passionate frontend Developer with expertise in
+                            creating stunning and functional websites. I love
+                            turning ideas into reality through clean code and
+                            modern design.</p>
+                        <div class="btn-group">
+                            <a href="#contact" class="btn">Get In Touch</a>
+                            <a href="assets/hanlwinshein.pdf"
+                                download="HanLwinShein_CV.pdf"
+                                class="btn-outline cv-download">
+                                <i class="fas fa-download"></i> Download CV
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-image scroll-reveal">
+                        <img src="assets/myphoto.png" alt="Han Lwin Shein">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-title scroll-reveal">
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-content">
+                    <div class="about-image scroll-reveal">
+                        <img src="assets/myphoto.png" alt="About Han">
+                    </div>
+                    <div class="about-text">
+                        <h3 class="scroll-reveal">A dedicated developer with a
+                            passion for creating</h3>
+                        <p class="scroll-reveal">Hello! I'm Han Lwin Shein, a
+                            web developer based in Software House. I enjoy
+                            creating things that live on the internet, whether
+                            that be websites, applications, or anything in
+                            between.</p>
+                        <p class="scroll-reveal">My journey in web development
+                            started in 2023 when I decided to try editing custom
+                            Tumblr themes — turns out hacking together a custom
+                            reblog button taught me a lot about HTML & CSS!</p>
+                        <p class="scroll-reveal">Fast-forward to today, and I've
+                            had the privilege of working at an advertising
+                            agency, a start-up, and a huge corporation. My main
+                            focus these days is building accessible, inclusive
+                            products and digital experiences.</p>
+                        <div class="btn-group scroll-reveal">
+                            <a href="assets/hanlwinshein.pdf"
+                                download="HanLwinShein.pdf"
+                                class="btn-outline cv-download">
+                                <i class="fas fa-download"></i> Download CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="skills" class="section alt-bg">
+            <div class="container">
+                <div class="section-title scroll-reveal">
+                    <h2>My Skills</h2>
+                </div>
+                <div class="skills-slideshow">
+                    <div class="slide active">
+                        <div class="skill scroll-reveal"><i
+                                class="fab fa-html5"></i><h3>HTML5</h3><p>Semantic
+                                markup, accessibility, and modern HTML5
+                                features.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class="fab fa-css3-alt"></i><h3>CSS3</h3><p>Responsive
+                                design, Flexbox, Grid, and CSS animations.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class="fab fa-js"></i><h3>JavaScript</h3><p>ES6+,
+                                DOM manipulation, and modern JavaScript
+                                frameworks.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class='fas fa-seedling'></i><h3>Java Spring
+                                framework</h3><p>Building robust backend APIs with
+                                Spring
+                                ecosystem.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class="fa-brands fa-python"></i><h3>Python</h3><p>Developing
+                                efficient algorithms and data processing
+                                scripts.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class="fab fa-react"></i><h3>React</h3><p>Building
+                                dynamic user interfaces with modern React
+                                features.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class="fab fa-node-js"></i><h3>Node.js</h3><p>Building
+                                scalable server-side applications with Express and
+                                other Node.js frameworks.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class="fa-brands fa-git"></i><h3>Git</h3><p>Version
+                                control and collaboration with Git and
+                                GitHub.</p></div>
+                    </div>
+                    <div class="slide">
+                        <div class="skill scroll-reveal"><i
+                                class="fa-brands fa-github"></i><h3>GitHub</h3><p>Managing
+                                code repositories and contributing to open-source
+                                projects.</p></div>
+                        <div class="skill scroll-reveal">
+                            <i class="fa-brands fa-bootstrap"></i>
+                            <h3>Bootstrap</h3>
+                            <p>Building responsive websites quickly with Bootstrap's
+                                pre-designed components and grid system.</p>
+                        </div>
+                        <div class="skill scroll-reveal"><i
+                                class="fa-solid fa-database"></i><h3>SQL & MongoDB</h3><p>Designing
+                                and querying relational and NoSQL databases for efficient data
+                                management.</p></div>
+                        <div class="skill scroll-reveal"><i
+                                class='bx-bxl-c-sharp'></i>
+                            <h3>C#</h3>
+                            <p>Developing applications and games using C# and the
+                                .NET framework.</p>
+                        </div>
+                        <div class="skill scroll-reveal"><i
+                                class="fa-brands fa-java"></i><h3>Java</h3><p>Developing
+                                scalable applications with the Java programming
+                                language.</p>
+                        </div>
+                        <div class="skill scroll-reveal">
+                            <i class="fa-brands fa-angular"></i>
+                            <h3>Angular</h3>
+                            <p>Building dynamic web applications using Angular's
+                                powerful features and TypeScript.</p>
+                        </div>
+                    </div>
+                    <div class="slide-navigation">
+                        <button class="slide-btn prev-slide" disabled>&lt;</button>
+                        <button class="slide-btn next-slide">&gt;</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-title scroll-reveal">
+                    <h2>My Projects</h2>
+                </div>
+                <div class="projects-container">
+                    <div class="project scroll-reveal">
+                        <div class="project-image"><img
+                                src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="E-Commerce"></div>
+                        <div class="project-info"><h3>E-Commerce
+                                Website</h3><p>Fully responsive platform with
+                                product filtering and cart functionality.</p><a
+                                href="https://publicmmarket.store"
+                                target="_blank" class="btn">View
+                                Project</a></div>
+                    </div>
+                    <div class="project scroll-reveal">
+                        <div class="project-image"><img
+                                src="https://media.istockphoto.com/id/1500538210/video/laptop-screen-with-list-of-films-on-streaming-service.jpg?s=640x640&k=20&c=VHJ3QL1pTYqPGAJX3XPOiYVosyZO-EvQcV6Rrx2KtZY="
+                                alt="Movie Website"></div>
+                        <div class="project-info"><h3>Movie
+                                Website</h3><p>Streaming catalog with React and
+                                Node.js integration.</p><a
+                                href="https://concealmovie.netlify.app"
+                                target="_blank" class="btn">View
+                                Project</a></div>
+                    </div>
+                    <div class="project scroll-reveal">
+                        <div class="project-image"><img
+                                src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Task App"></div>
+                        <div class="project-info"><h3>Task Management
+                                App</h3><p>Drag-and-drop task management with
+                                local storage support.</p><a href="#"
+                                class="btn">View Project</a></div>
+                    </div>
+                    <div class="project scroll-reveal">
+                        <div class="project-image"><img
+                                src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                alt="Travel Blog"></div>
+                        <div class="project-info"><h3>Travel Blog</h3><p>Dynamic
+                                content loading and category filtering, fully
+                                responsive.</p><a
+                                href="https://concealtravel.netlify.app"
+                                target="_blank" class="btn">View
+                                Project</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="section alt-bg">
+            <div class="container">
+                <div class="section-title scroll-reveal">
+                    <h2>Contact Me</h2>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-item scroll-reveal"><i
+                                class="fas fa-envelope"></i><div><h3>Email</h3><p>hanlwinshein@gmail.com</p></div></div>
+                        <div class="contact-item scroll-reveal"><i
+                                class="fas fa-phone"></i><div><h3>Phone</h3><p>+95
+                                    975 567 820 6</p></div></div>
+                        <div class="contact-item scroll-reveal"><i
+                                class="fas fa-map-marker-alt"></i><div><h3>Location</h3><p>No.931B,
+                                    Kyansittthar(1st) Street, East Dagon,
+                                    Yangon</p></div></div>
+                    </div>
+                    <div class="contact-form scroll-reveal">
+                        <form id="contact-form">
+                            <div class="form-group"><label for="name">Your
+                                    Name</label><input type="text" id="name"
+                                    name="name" class="form-control"
+                                    placeholder="Enter your name"
+                                    required></div>
+                            <div class="form-group"><label for="email">Your
+                                    Email</label><input type="email" id="email"
+                                    name="email" class="form-control"
+                                    placeholder="Enter your email"
+                                    required></div>
+                            <div class="form-group"><label for="message">Your
+                                    Message</label><textarea id="message"
+                                    name="message" class="form-control"
+                                    placeholder="Enter your message"
+                                    required></textarea></div>
+                            <button type="submit" class="btn">Send
+                                Message</button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="logo">MrHan</div>
+                    <div class="social-links">
+                        <a href="https://github.com/han075567"
+                            target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.facebook.com/hanlwin.shane.5"
+                            target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#"
+                            target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a
+                            href="#"
+                            target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="copyright"><p>&copy; 2025 MrHan. All Rights
+                        Reserved.</p></div>
+            </div>
+        </footer>
+
+        <script>
+    (function() {
+        const revealElements = document.querySelectorAll('.scroll-reveal');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                } else {
+                    entry.target.classList.remove('visible');
+                }
+            });
+        }, { threshold: 0.2, rootMargin: "0px 0px -10px 0px" }); 
+        
+        revealElements.forEach(el => observer.observe(el));
+        
+        setTimeout(() => {
+            revealElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+                if (rect.top < windowHeight - 100 && rect.bottom > 60) {
+                    el.classList.add('visible');
+                }
+            });
+        }, 100);
+        
+        document.body.classList.add('dark-theme');
+        
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        if (menuToggle) {
+            menuToggle.addEventListener('click', () => {
+                navLinks.classList.toggle('active');
+            });
+        }
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === "#" || href === "") return;
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    const offset = 80;
+                    const elementPos = target.getBoundingClientRect().top + window.scrollY;
+                    window.scrollTo({ top: elementPos - offset, behavior: 'smooth' });
+                }
+            });
+        });
+        
+        const toastEl = document.getElementById('download-toast');
+        function showToast(msg) {
+            if (!toastEl) return;
+            toastEl.textContent = msg || "Downloading CV ...";
+            toastEl.classList.add('show');
+            setTimeout(() => toastEl.classList.remove('show'), 2500);
+        }
+        const allCvBtns = document.querySelectorAll('.cv-download');
+        allCvBtns.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                showToast('Your CV is downloading...');
+            });
+        });
+        
+        const contactForm = document.getElementById('contact-form');
+        const formStatusDiv = document.getElementById('form-status');
+        
+        if (contactForm) {
+            contactForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                const name = document.getElementById('name').value.trim();
+                const email = document.getElementById('email').value.trim();
+                const message = document.getElementById('message').value.trim();
+                
+                if (!name || !email || !message) {
+                    formStatusDiv.textContent = 'Please fill in all fields.';
+                    formStatusDiv.className = 'form-status error';
+                    setTimeout(() => {
+                        formStatusDiv.style.display = 'none';
+                        formStatusDiv.className = 'form-status';
+                    }, 3000);
+                    return;
+                }
+                
+                const submitBtn = contactForm.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerText;
+                submitBtn.innerText = 'Sending...';
+                submitBtn.disabled = true;
+                
+                try {
+                    const response = await fetch('https://formsubmit.co/ajax/hanlwinshein@gmail.com', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                        body: JSON.stringify({
+                            name: name,
+                            email: email,
+                            message: message,
+                            _subject: `New message from ${name} - Portfolio Contact`
+                        })
+                    });
+                    const data = await response.json();
+                    if (response.ok && data.success !== false) {
+                        formStatusDiv.textContent = 'Message sent successfully! I will reply soon.';
+                        formStatusDiv.className = 'form-status success';
+                        contactForm.reset();
+                        setTimeout(() => {
+                            formStatusDiv.style.display = 'none';
+                            formStatusDiv.className = 'form-status';
+                        }, 5000);
+                    } else {
+                        throw new Error('Failed');
+                    }
+                } catch (error) {
+                    console.error(error);
+                    formStatusDiv.textContent = 'Failed to send. Please email me directly at hanlwinshein@gmail.com';
+                    formStatusDiv.className = 'form-status error';
+                    setTimeout(() => {
+                        formStatusDiv.style.display = 'none';
+                        formStatusDiv.className = 'form-status';
+                    }, 5000);
+                } finally {
+                    submitBtn.innerText = originalText;
+                    submitBtn.disabled = false;
+                }
+            });
+        }
+        
+        // Skills slideshow
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.querySelector('.prev-slide');
+        const nextBtn = document.querySelector('.next-slide');
+        let currentSlide = 0;
+        
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            prevBtn.disabled = index === 0;
+            nextBtn.disabled = index === slides.length - 1;
+        }
+        
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        });
+        
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+        
+        showSlide(currentSlide);
+    })();
+</script>
+    </body>
+</html>
